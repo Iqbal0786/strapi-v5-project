@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_card_cards",
+  "info": {
+    "displayName": "Card",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "titile": {
+      "type": "string",
+      "required": true
+    },
+    "heading": {
+      "type": "string",
+      "required": true
+    },
+    "subHeading": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}

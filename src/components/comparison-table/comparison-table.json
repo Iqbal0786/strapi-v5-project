@@ -1,0 +1,34 @@
+{
+    "collectionName": "components_comparison_table_comparison_tables",
+    "info": {
+        "displayName": "Comparison Table",
+        "icon": "layout",
+        "description": "Insurance product comparison table with columns and rows."
+    },
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "showSerialNumber": {
+            "type": "boolean",
+            "default": false
+        },
+        "serialNumberLabel": {
+            "type": "string",
+            "default": "S.No."
+        },
+        "columns": {
+            "type": "component",
+            "component": "comparison-table.table-column",
+            "repeatable": true,
+            "required": true
+        },
+        "rows": {
+            "type": "component",
+            "component": "comparison-table.table-row",
+            "repeatable": true,
+            "required": true
+        }
+    }
+}

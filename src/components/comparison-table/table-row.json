@@ -1,0 +1,73 @@
+{
+    "collectionName": "components_comparison_table_table_rows",
+    "info": {
+        "displayName": "Table Row",
+        "icon": "bulletList",
+        "description": "A row in the comparison table. Pick rowType first, then fill relevant fields."
+    },
+    "attributes": {
+        "rowType": {
+            "type": "enumeration",
+            "enum": [
+                "section_header",
+                "sub_header",
+                "data",
+                "note",
+                "sub_table"
+            ],
+            "default": "data",
+            "required": true
+        },
+        "serialNumber": {
+            "type": "string"
+        },
+        "label": {
+            "type": "text"
+        },
+        "description": {
+            "type": "text"
+        },
+        "cells": {
+            "type": "component",
+            "component": "comparison-table.table-cell",
+            "repeatable": true
+        },
+        "cellType": {
+            "type": "enumeration",
+            "enum": [
+                "text",
+                "icon"
+            ],
+            "default": "text"
+        },
+        "textAlign": {
+            "type": "enumeration",
+            "enum": [
+                "start",
+                "center",
+                "end"
+            ],
+            "default": "center"
+        },
+        "noteContent": {
+            "type": "richtext"
+        },
+        "subTableLabel": {
+            "type": "string"
+        },
+        "subTableHeaders": {
+            "type": "component",
+            "component": "comparison-table.table-cell",
+            "repeatable": true
+        },
+        "subTableRows": {
+            "type": "component",
+            "component": "comparison-table.sub-table-row",
+            "repeatable": true
+        },
+        "isHighlighted": {
+            "type": "boolean",
+            "default": false
+        }
+    }
+}

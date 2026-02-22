@@ -1,0 +1,26 @@
+{
+    "collectionName": "components_comparison_table_table_columns",
+    "info": {
+        "displayName": "Table Column",
+        "icon": "grid",
+        "description": "Column header for comparison table. Use columnGroupLabel to group columns under a spanning header."
+    },
+    "attributes": {
+        "name": {
+            "type": "string",
+            "required": true
+        },
+        "columnGroupLabel": {
+            "type": "string"
+        },
+        "textAlign": {
+            "type": "enumeration",
+            "enum": [
+                "start",
+                "center",
+                "end"
+            ],
+            "default": "center"
+        }
+    }
+}

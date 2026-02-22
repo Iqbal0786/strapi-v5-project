@@ -1,0 +1,51 @@
+{
+  "kind": "collectionType",
+  "collectionName": "equity_funds",
+  "info": {
+    "singularName": "equity-fund",
+    "pluralName": "equity-funds",
+    "displayName": "EquityFund"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "heroSection": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "hero.hero",
+      "repeatable": false,
+      "required": true
+    },
+    "fundTypes": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "card.card",
+      "repeatable": true,
+      "required": true
+    },
+    "table": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "comparison-table.comparison-table",
+      "repeatable": false
+    }
+  }
+}

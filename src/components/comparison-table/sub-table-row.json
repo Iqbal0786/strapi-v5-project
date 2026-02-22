@@ -1,0 +1,16 @@
+{
+    "collectionName": "components_comparison_table_sub_table_rows",
+    "info": {
+        "displayName": "Sub Table Row",
+        "icon": "bulletList",
+        "description": "A data row inside a sub-table. Add one cell per column."
+    },
+    "attributes": {
+        "cells": {
+            "type": "component",
+            "component": "comparison-table.table-cell",
+            "repeatable": true,
+            "required": true
+        }
+    }
+}

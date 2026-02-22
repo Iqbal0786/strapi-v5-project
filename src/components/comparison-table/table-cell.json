@@ -1,0 +1,13 @@
+{
+    "collectionName": "components_comparison_table_table_cells",
+    "info": {
+        "displayName": "Table Cell",
+        "icon": "pencil",
+        "description": "A single cell value in a table row."
+    },
+    "attributes": {
+        "value": {
+            "type": "text"
+        }
+    }
+}
